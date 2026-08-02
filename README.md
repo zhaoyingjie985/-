@@ -4,7 +4,7 @@
 
 基于 OpenClaw 的智能科研可视化助手。上传数据 → AI 分析 → 推荐图型 → 期刊级出图，全程自动化，无需编写代码。
 
-![Demo Heatmap](images/demo_heatmap.png)
+![Demo](images/demo_bar.png)
 
 ## 功能
 
