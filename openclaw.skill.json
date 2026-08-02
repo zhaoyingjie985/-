@@ -1,0 +1,43 @@
+{
+  "id": "sciplot",
+  "name": "智绘科研",
+  "version": "1.0.0",
+  "description": "基于OpenClaw的智能科研可视化助手。用户上传科研数据，AI自动分析、推荐最优图型、生成Nature/Science/Cell期刊级图片。",
+  "author": "赵英杰",
+  "license": "MIT",
+  "skills": [
+    {
+      "path": "SKILL.md",
+      "name": "sciplot",
+      "description": "科研绘图智能助手"
+    }
+  ],
+  "tools": [
+    {
+      "path": "tools/plot-tool.js",
+      "name": "sciplot",
+      "description": "生成科研图片的核心工具"
+    }
+  ],
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "defaultTemplate": {
+        "type": "string",
+        "enum": ["nature", "science", "cell"],
+        "default": "nature",
+        "description": "默认期刊模板"
+      },
+      "outputDir": {
+        "type": "string",
+        "default": "/mnt/e/智绘科研",
+        "description": "图片输出目录"
+      },
+      "dpi": {
+        "type": "integer",
+        "default": 300,
+        "description": "输出图片DPI"
+      }
+    }
+  }
+}
